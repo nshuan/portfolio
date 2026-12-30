@@ -15,7 +15,7 @@ export const PersonalInfo: AboutMeData = {
   introduction: "I'm a Unity Game Developer passionate about creating engaging and enjoyable gameplay experiences. I primarily work with Unity and C#, focusing on gameplay programming, game feel, game systems, and performance optimization. I'm currently developing my skills and exploring new chances to build better, more well-crafted games.",
   image: "/images/Profile.jpg",
   aboutImage: undefined, // optional second photo for the About section, defaults to image
-  cvUrl: "/files/YOUR_CV.pdf", // set to undefined to hide the CV buttons
+  cvUrl: "", // set to undefined to hide the CV buttons
   aboutTitle: "",
   bio: [
     "My journey into game development began with a desire to create something that I could truly call my own. What I love most about making games is that every game, when crafted with genuine passion and dedication, has its own way of shining. I enjoy refining the smallest details, knowing that each little improvement contributes to a more polished experience and makes a game feel great.",
