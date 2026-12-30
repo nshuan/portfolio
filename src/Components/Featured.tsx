@@ -184,7 +184,7 @@ const Featured: React.FC = () => {
       <Container>
         <SectionHeader>
           <Eyebrow>Featured project</Eyebrow>
-          <SectionTitle>What I'm working on</SectionTitle>
+          <SectionTitle>Project Spotlight</SectionTitle>
         </SectionHeader>
 
         <Card>

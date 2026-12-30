@@ -124,7 +124,7 @@ const Contact: React.FC = () => {
         <Panel>
           <Intro>
             <Eyebrow>Contact</Eyebrow>
-            <SectionTitle>Let's work together</SectionTitle>
+            <SectionTitle>Get in touch</SectionTitle>
             <SectionLead>{PersonalInfo.contactText}</SectionLead>
 
             {config.phoneNumberToSend && (
