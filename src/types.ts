@@ -41,9 +41,20 @@ export interface Link {
   url: string;
 }
 
+// Use formatted strings (e.g. "$50K+", "10K+", "45 min"). Omit any stat to hide it.
+export interface GameStats {
+  revenue?: string;
+  copiesSold?: string;
+  peakCcu?: string;
+  wishlists?: string;
+  totalPlayers?: string;
+  medianPlaytime?: string;
+}
+
 export interface Game {
   name: string;
   description: string;
+  stats?: GameStats;
   genres: string[];
   kind: GameKind;
   platforms: Platform[];

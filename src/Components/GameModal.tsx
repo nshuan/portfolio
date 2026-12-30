@@ -4,6 +4,7 @@ import { Game, MediaType } from "../types";
 import { Button, Chip, ChipRow } from "../Styles/StyledComponents";
 import { asset, kindLabel, mediaThumb, youtubeEmbed } from "../utils";
 import Icon from "./Icon";
+import GameStats from "./GameStats";
 
 const fadeIn = keyframes`
   from { opacity: 0; }
@@ -338,6 +339,7 @@ const GameModal: React.FC<GameModalProps> = ({ game, startIndex = 0, onClose }) 
           <Kind>{kindLabel[game.kind]}</Kind>
           <h3>{game.name}</h3>
           <p>{game.description}</p>
+          <GameStats stats={game.stats} />
           <ChipRow>
             {game.genres.map((g) => (
               <Chip key={g}>{g}</Chip>

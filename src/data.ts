@@ -59,6 +59,14 @@ export const games: Game[] = [
       { icon: "steam", label: "Available on Steam", url: "https://store.steampowered.com/app/3913310/Ash_Warden/" }
     ],
     media: [video("91fumuPHSAg"), ...shots("ASH_WARDEN", ["screenshot_0.jpg", "screenshot_1.jpg", "screenshot_2.jpg", "screenshot_3.jpg", "screenshot_4.jpg", "screenshot_5.jpg", "screenshot_6.jpg"])],
+    stats: {
+      revenue: "$65K+",
+      copiesSold: "11K+",
+      peakCcu: "",
+      wishlists: "22K+",
+      totalPlayers: "",
+      medianPlaytime: "",
+    },
   },
   {
     name: "Nullnest",
@@ -69,6 +77,14 @@ export const games: Game[] = [
     engine: GameEngine.Unity,
     links: [{ icon: "steam", label: "Available on Steam", url: "https://store.steampowered.com/app/4996910/Nullnest/" }],
     media: [video("4hiXszU_Fvo"), ...shots("NULLNEST", ["screenshot_0.jpg", "screenshot_1.jpg", "screenshot_2.jpg", "screenshot_3.jpg", "screenshot_4.jpg", "screenshot_5.jpg", "screenshot_6.jpg", "screenshot_7.jpg", "screenshot_8.jpg"])],
+    stats: {
+      revenue: "$24K+",
+      copiesSold: "",
+      peakCcu: "343",
+      wishlists: "",
+      totalPlayers: "",
+      medianPlaytime: "215 mins",
+    },
   },
   {
     name: "1945 Air Force",

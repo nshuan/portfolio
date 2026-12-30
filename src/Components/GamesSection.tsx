@@ -6,6 +6,7 @@ import { Chip, ChipRow, Container, Eyebrow, Section, SectionHeader, SectionLead,
 import { asset, kindLabel } from "../utils";
 import GameModal, { PlayGlyph } from "./GameModal";
 import Icon from "./Icon";
+import GameStats from "./GameStats";
 
 const Top = styled.div`
   display: flex;
@@ -244,6 +245,7 @@ const GameCard: React.FC<{ game: Game; onOpen: () => void }> = ({ game, onOpen }
       <Body>
         <h3>{game.name}</h3>
         <p>{game.description}</p>
+        <GameStats stats={game.stats} />
         <ChipRow>
           {game.genres.slice(0, 3).map((g) => (
             <Chip key={g}>{g}</Chip>

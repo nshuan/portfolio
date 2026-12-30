@@ -6,6 +6,7 @@ import { Button, Chip, ChipRow, Container, Eyebrow, Section, SectionHeader, Sect
 import { asset, mediaThumb, youtubeEmbed } from "../utils";
 import GameModal, { PlayGlyph } from "./GameModal";
 import Icon from "./Icon";
+import GameStats from "./GameStats";
 
 const Card = styled.article`
   position: relative;
@@ -203,6 +204,7 @@ const Featured: React.FC = () => {
           <Info>
             {featured.logo ? <Logo src={asset(featured.logo)} alt={game.name} /> : <Title>{game.name}</Title>}
             <Description>{game.description}</Description>
+            <GameStats stats={game.stats} />
             <ChipRow>
               {game.genres.map((g) => (
                 <Chip key={g}>{g}</Chip>

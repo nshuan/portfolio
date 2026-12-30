@@ -70,6 +70,23 @@ Put each game's screenshots in their own folder under `public/images/games/`, th
 
 **Tip:** keep screenshots around 1600px wide and save them as `.jpg` or `.webp`. Huge PNGs make the page slow.
 
+#### Optional game stats
+
+Add `stats` to any game in `src/data.ts`. The same values appear below its description in the featured section, games grid, and popup gallery. For example (illustrative values only):
+
+~~~ts
+stats: {
+  revenue: "$50K+",
+  copiesSold: "10K+",
+  peakCcu: "500",
+  wishlists: "20K+",
+  totalPlayers: "15K+",
+  medianPlaytime: "45 min",
+},
+~~~
+
+Keep only the fields you want to show. Values are strings, so you can include currencies, units, and suffixes. Omitted or blank values stay hidden; leaving out `stats` or using `stats: {}` hides the entire block, including its dividers. Stats use up to three columns and wrap into fewer columns in narrow cards.
+
 ### 3. Images and files
 
 | What | Where |
