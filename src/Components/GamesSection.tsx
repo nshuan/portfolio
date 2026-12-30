@@ -267,7 +267,8 @@ const GameCard: React.FC<{ game: Game; onOpen: () => void }> = ({ game, onOpen }
 const GamesSection: React.FC = () => {
   const [filter, setFilter] = useState<FilterKey>("all");
   const [open, setOpen] = useState<Game | null>(null);
-  const others = games.filter((g) => g.name !== featured?.game);
+  const featuredGame = games.find((g) => g.name === featured?.game);
+  const others = games.filter((g) => g !== featuredGame);
   const visible = filter === "all" ? others : others.filter((g) => g.kind === filter);
   const countOf = (key: FilterKey) => (key === "all" ? others.length : others.filter((g) => g.kind === key).length);
   // Only offer filters for kinds that actually have games
@@ -279,7 +280,7 @@ const GamesSection: React.FC = () => {
         <Top>
           <SectionHeader>
             <Eyebrow>Portfolio</Eyebrow>
-            <SectionTitle>{featured ? "More games I've made" : "Games I've made"}</SectionTitle>
+            <SectionTitle>{featuredGame ? "More games I've made" : "Games I've made"}</SectionTitle>
             <SectionLead>Click any game for screenshots, video and links.</SectionLead>
           </SectionHeader>
           {shownFilters.length > 2 && (

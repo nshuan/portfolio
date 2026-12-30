@@ -173,7 +173,8 @@ const Featured: React.FC = () => {
   if (!featured) return null;
 
   const { game: gameName } = featured;
-  const game = games.find((g) => g.name === gameName)!;
+  const game = games.find((g) => g.name === gameName);
+  if (!game) return null;
   const trailer = game.media.find((m) => m.type === MediaType.YouTube);
   const screenshots = game.media.map((m, i) => ({ m, i })).filter(({ m }) => m.type === MediaType.Image);
   const poster = featured.poster ?? screenshots[0].m.source;
