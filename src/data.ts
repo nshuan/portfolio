@@ -13,7 +13,7 @@ export const PersonalInfo: AboutMeData = {
   headline: "Hi, I'm Huân. I play games, ",
   headlineHighlight: "I make games.",
   introduction: "I'm a Unity Game Developer passionate about creating engaging and enjoyable gameplay experiences. I primarily work with Unity and C#, focusing on gameplay programming, game feel, game systems, and performance optimization. I'm currently developing my skills and exploring new chances to build better, more well-crafted games.",
-  image: "/images/Profile.jpg",
+  image: "/images/Profile.JPG",
   aboutImage: undefined, // optional second photo for the About section, defaults to image
   cvUrl: "", // set to undefined to hide the CV buttons
   aboutTitle: "",
