@@ -38,7 +38,7 @@ export const PersonalInfo: AboutMeData = {
 export const socials: Link[] = [
   { icon: "linkedin", label: "Huan Nguyen Sy", url: "https://www.linkedin.com/in/huan-nguyen-sy/" },
   { icon: "github", label: "nshuan", url: "https://github.com/nshuan" },
-  { icon: "email", label: "Email", url: "huanns.norman@gmail.com" },
+  { icon: "email", label: "Email", url: "mailto:huanns.norman@gmail.com" },
 ];
 
 // Optional big showcase for your main game. Set to undefined to hide it.
