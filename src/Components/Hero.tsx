@@ -210,7 +210,7 @@ const Hero: React.FC = () => (
         </Title>
         <Lead>{PersonalInfo.introduction}</Lead>
         <Actions>
-          <Button href="#games">See my games</Button>
+          <Button href="#featured">See my games</Button>
           <Button href="#contact" $variant="ghost">
             Get in touch
           </Button>

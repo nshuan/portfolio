@@ -102,6 +102,8 @@ export const Button = styled.a<{ $variant?: "primary" | "ghost" }>`
       ? css`
           color: var(--on-accent);
           background: var(--accent-gradient);
+          background-origin: border-box;
+          background-repeat: no-repeat;
           box-shadow: 0 10px 30px -10px var(--accent-glow);
 
           &:hover {
