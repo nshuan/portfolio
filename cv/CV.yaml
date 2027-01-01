@@ -1,0 +1,263 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+cv:
+  name: Nguyen Sy Huan
+  headline:
+  location: Ho Chi Minh, Vietnam
+  email: huanns.norman@gmail.com
+  photo:
+  phone: +84 372959540
+  website: https://nshuan.github.io/portfolio/
+  social_networks:
+    - network: LinkedIn
+      username: huan-nguyen-sy
+    - network: GitHub
+      username: nshuan
+  custom_connections:
+  sections:
+    experience:
+      - company: Another World Studio (formerly Mgfa Studio)
+        position: Co-Founder & CTO
+        date:
+        start_date: 2026-03
+        end_date: present
+        location: Ho Chi Minh, Vietnam
+        summary:
+        highlights:
+          - Co-founded the studio and served as CTO and Lead Developer for **Ash Warden** and **Nullnest**, two Unity-based PC games.
+          - Built the Unity/C# codebase, conducted code reviews, and provided technical guidance to one other developer.
+          - Developed interconnected gameplay systems for **Nullnest**, including a skill tree, a gem system, and build synergies.
+          - '**Ash Warden**, the studio''s debut title, reached **11K+ copies sold** and **$65K+ in revenue**.'
+      - company: Falcon Game Studio
+        position: Game Developer
+        date:
+        start_date: 2024-09
+        end_date: 2025-12
+        location: Hanoi, Vietnam
+        summary:
+        highlights:
+          - Contributed to post-launch development and ongoing maintenance of **1945 Air Force**.
+          - Implemented live events and UI updates to support the game's live operations.
+          - 'Worked as the primary developer for **Hexa Stack: Sorting Puzzle**, responsible for ongoing maintenance.'
+      - company: Falcon Game Studio
+        position: Game Developer Intern
+        date:
+        start_date: 2023-12
+        end_date: 2024-07
+        location: Hanoi, Vietnam
+        summary:
+        highlights:
+          - 'Contributed to **Hexa Stack: Sorting Puzzle** from the start of the project, implementing UI in Unity/C#.'
+          - Added in-game content using the existing codebase.
+    projects:
+      - name: '[Ash Warden](https://store.steampowered.com/app/3913310/Ash_Warden/)'
+        summary: '**Lead Developer** | Unity, C# | Windows'
+        highlights:
+          - Developed a dark fantasy incremental tower defense game centered on strategic upgrades, progression, and build synergies.
+          - Built the studio's debut title from scratch to completion in approximately **five months**.
+          - 'Game results: **11K+ copies sold**, **$65K+ in revenue**, and **22K+ wishlists**.'
+      - name: '[Nullnest](https://store.steampowered.com/app/4996910/Nullnest/)'
+        summary: '**Lead Developer** | Unity, C# | Windows'
+        highlights:
+          - Developed an incremental tower defense game with bullet heaven elements, featuring an extensive skill tree, a gem system, and build synergies.
+          - Completed the project in nearly **three months**, with a more structured codebase and substantially improved game performance compared with Ash Warden.
+          - 'Game results: **$24K+ in revenue**, **343 peak concurrent players**, and **215-minute median playtime**.'
+    education:
+      - institution: Hanoi University of Science and Technology
+        area: Mathematics and Informatics
+        degree: bachelor
+        date:
+        start_date: 2020-09
+        end_date: 2024-06
+        location: Hanoi, Vietnam
+        summary:
+        highlights:
+          - 'Rank: Good'
+      - institution: Ha Tinh High School for the Gifted
+        area: Mathematics
+        date:
+        start_date: 2017-09
+        end_date: 2020-06
+        location: Ha Tinh, Vietnam
+        summary:
+        highlights:
+          - 'Rank: Excellent'
+          - Awarded 3rd Prize in Vietnamese Olympic of Mathematics 2018
+design:
+  theme: engineeringresumes
+  # page:
+  #   size: us-letter
+  #   top_margin: 0.7in
+  #   bottom_margin: 0.7in
+  #   left_margin: 0.7in
+  #   right_margin: 0.7in
+  #   show_footer: false
+  #   show_top_note: true
+  # colors:
+  #   body: rgb(0, 0, 0)
+  #   name: rgb(0, 0, 0)
+  #   headline: rgb(0, 0, 0)
+  #   connections: rgb(0, 0, 0)
+  #   section_titles: rgb(0, 0, 0)
+  #   links: rgb(0, 0, 0)
+  #   footer: rgb(128, 128, 128)
+  #   top_note: rgb(128, 128, 128)
+  # typography:
+  #   line_spacing: 0.6em
+  #   alignment: justified
+  #   date_and_location_column_alignment: right
+  #   font_family:
+  #     body: XCharter
+  #     name: XCharter
+  #     headline: XCharter
+  #     connections: XCharter
+  #     section_titles: XCharter
+  #   font_size:
+  #     body: 10pt
+  #     name: 25pt
+  #     headline: 10pt
+  #     connections: 10pt
+  #     section_titles: 1.2em
+  #   small_caps:
+  #     name: false
+  #     headline: false
+  #     connections: false
+  #     section_titles: false
+  #   bold:
+  #     name: false
+  #     headline: false
+  #     connections: false
+  #     section_titles: true
+  # links:
+  #   underline: true
+  #   show_external_link_icon: false
+  # header:
+  #   alignment: center
+  #   photo_width: 3.5cm
+  #   photo_position: left
+  #   photo_space_left: 0.4cm
+  #   photo_space_right: 0.4cm
+  #   space_below_name: 0.7cm
+  #   space_below_headline: 0.7cm
+  #   space_below_connections: 0.7cm
+  #   connections:
+  #     phone_number_format: national
+  #     hyperlink: true
+  #     show_icons: false
+  #     display_urls_instead_of_usernames: true
+  #     separator: '|'
+  #     space_between_connections: 0.5cm
+  # section_titles:
+  #   type: with_full_line
+  #   line_thickness: 0.5pt
+  #   space_above: 0.5cm
+  #   space_below: 0.3cm
+  # sections:
+  #   allow_page_break: true
+  #   space_between_regular_entries: 0.42cm
+  #   space_between_text_based_entries: 0.15cm
+  #   show_time_spans_in: []
+  # entries:
+  #   date_and_location_width: 4.15cm
+  #   side_space: 0cm
+  #   space_between_columns: 0.1cm
+  #   allow_page_break: false
+  #   short_second_row: false
+  #   degree_width: 1cm
+  #   summary:
+  #     space_above: 0.08cm
+  #     space_left: 0cm
+  #   highlights:
+  #     bullet: ●
+  #     nested_bullet: ●
+  #     space_left: 0cm
+  #     space_above: 0.08cm
+  #     space_between_items: 0.08cm
+  #     space_between_bullet_and_text: 0.3em
+  # templates:
+  #   footer: '*NAME -- PAGE_NUMBER/TOTAL_PAGES*'
+  #   top_note: '*LAST_UPDATED CURRENT_DATE*'
+  #   single_date: MONTH_ABBREVIATION YEAR
+  #   date_range: START_DATE – END_DATE
+  #   time_span: HOW_MANY_YEARS YEARS HOW_MANY_MONTHS MONTHS
+  #   one_line_entry:
+  #     main_column: '**LABEL:** DETAILS'
+  #   education_entry:
+  #     main_column: |-
+  #       **INSTITUTION**, DEGREE_WITH_AREA -- LOCATION
+  #       SUMMARY
+  #       HIGHLIGHTS
+  #     degree_column:
+  #     date_and_location_column: DATE
+  #   normal_entry:
+  #     main_column: |-
+  #       **NAME** -- **LOCATION**
+  #       SUMMARY
+  #       HIGHLIGHTS
+  #     date_and_location_column: DATE
+  #   experience_entry:
+  #     main_column: |-
+  #       **POSITION**, COMPANY -- LOCATION
+  #       SUMMARY
+  #       HIGHLIGHTS
+  #     date_and_location_column: DATE
+  #   publication_entry:
+  #     main_column: |-
+  #       **TITLE**
+  #       SUMMARY
+  #       AUTHORS
+  #       URL (JOURNAL)
+  #     date_and_location_column: DATE
+locale:
+  language: english
+  # last_updated: Last updated in
+  # month: month
+  # months: months
+  # year: year
+  # years: years
+  # present: present
+  # phrases:
+  #   degree_with_area: DEGREE in AREA
+  # month_abbreviations:
+  #   - Jan
+  #   - Feb
+  #   - Mar
+  #   - Apr
+  #   - May
+  #   - June
+  #   - July
+  #   - Aug
+  #   - Sept
+  #   - Oct
+  #   - Nov
+  #   - Dec
+  # month_names:
+  #   - January
+  #   - February
+  #   - March
+  #   - April
+  #   - May
+  #   - June
+  #   - July
+  #   - August
+  #   - September
+  #   - October
+  #   - November
+  #   - December
+settings:
+  current_date: today
+  render_command:
+    output_folder: rendercv_output
+    design:
+    locale:
+    typst_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.typ
+    pdf_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.pdf
+    markdown_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.md
+    html_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.html
+    png_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.png
+    dont_generate_markdown: false
+    dont_generate_html: false
+    dont_generate_typst: false
+    dont_generate_pdf: false
+    dont_generate_png: false
+  bold_keywords: []
+  pdf_title: NAME - CV
