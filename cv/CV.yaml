@@ -5,7 +5,7 @@ cv:
   location: Ho Chi Minh, Vietnam
   email: huanns.norman@gmail.com
   photo:
-  phone: +84 372959540
+  phone: "+84372959540"
   website: https://nshuan.github.io/portfolio/
   social_networks:
     - network: LinkedIn
@@ -84,6 +84,9 @@ cv:
           - Awarded 3rd Prize in Vietnamese Olympic of Mathematics 2018
 design:
   theme: engineeringresumes
+  header:
+    connections:
+      phone_number_format: international
   # page:
   #   size: us-letter
   #   top_margin: 0.7in
